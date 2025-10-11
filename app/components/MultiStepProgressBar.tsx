@@ -26,7 +26,7 @@ const MultiStepProgressBar: React.FC<MultiStepProgressBarProps> = ({
                 <span className="text-white text-xs">✓</span>
               )}
             </div>
-            
+
             {index < steps.length - 1 && (
               <div 
                 className={`flex-1 h-1 ${
@@ -39,7 +39,7 @@ const MultiStepProgressBar: React.FC<MultiStepProgressBarProps> = ({
           </React.Fragment>
         ))}
       </div>
-      
+
       {/* Step labels */}
       <div className="flex justify-between">
         {steps.map((step, index) => (

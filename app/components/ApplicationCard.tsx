@@ -39,7 +39,7 @@ const ApplicationCard: React.FC<ApplicationCardProps> = ({
       <div className="w-5/6 p-6">
         {/* Job title */}
         <h3 className="poppins-semibold text-xl mb-4 text-gray-800">{jobTitle}</h3>
-        
+
         {/* Progress bar */}
         <div className="mt-2">
           <MultiStepProgressBar 
