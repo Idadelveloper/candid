@@ -70,7 +70,7 @@ function CandidateLogin() {
 
                     <div className="mt-4 text-center">
                         <p className="poppins-regular text-gray-600">
-                            Don't have an account? <a href="/signup" className="text-blue-600 hover:underline">Create account</a>
+                            Don&#39;t have an account? <a href="/signup" className="text-blue-600 hover:underline">Create account</a>
                         </p>
                     </div>
                 </form>
