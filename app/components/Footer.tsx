@@ -5,7 +5,7 @@ import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaGithub, FaEnvelope, F
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
-  
+
   return (
     <footer className="bg-white border-t border-gray-200 pt-10 pb-6">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
                 <Link href="/dashboard" className="poppins-regular text-gray-600 hover:text-blue-600">Dashboard</Link>
               </li>
               <li>
-                <Link href="/mock-interview" className="poppins-regular text-gray-600 hover:text-blue-600">Mock Interview</Link>
+                <Link href="/mock-interview" className="poppins-regular text-gray-600 hover:text-blue-600">Interview prep</Link>
               </li>
               <li>
                 <Link href="/leaderboard" className="poppins-regular text-gray-600 hover:text-blue-600">Leaderboard</Link>

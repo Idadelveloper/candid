@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import ApplicationCard from '../components/ApplicationCard';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -8,7 +8,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
   LineChart, Line, PieChart, Pie, Cell
 } from 'recharts';
-import { FaTrophy, FaFilter } from 'react-icons/fa';
+import { FaTrophy, FaFilter, FaLightbulb, FaSync } from 'react-icons/fa';
 
 export default function Dashboard() {
   const userData = {
