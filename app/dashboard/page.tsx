@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 import ApplicationCard from '../components/ApplicationCard';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -12,7 +13,7 @@ import { FaTrophy, FaFilter, FaLightbulb, FaSync } from 'react-icons/fa';
 
 export default function Dashboard() {
   const userData = {
-    name: "John Doe",
+    name: "The Hack Sisters",
     applicationsSent: 50,
     interviewScore: 60,
     leaderboardPosition: 15
@@ -72,11 +73,22 @@ export default function Dashboard() {
       <Navbar />
       <div className="p-8">
         <div className="max-w-7xl mx-auto">
-          {/* Welcome Section */}
-          <div className="bg-white rounded-lg shadow-md p-8 mb-8">
-            <h2 className="poppins-bold text-4xl text-gray-800">Welcome Back,</h2>
-            <h1 className="poppins-semibold text-3xl text-blue-600 mb-6">{userData.name}</h1>
-            <p className="poppins-medium text-xl text-gray-600">Your candid insights are ready!</p>
+
+          <div className="bg-white rounded-lg shadow-md p-8 mb-8 flex justify-between items-center relative overflow-hidden">
+            <div className="flex-1 z-10">
+              <h2 className="poppins-bold text-4xl text-gray-800">Welcome Back,</h2>
+              <h1 className="poppins-semibold text-3xl text-blue-600 mb-6">{userData.name}</h1>
+              <p className="poppins-medium text-xl text-gray-600">Your candid insights are ready!</p>
+            </div>
+            <div className="absolute bottom-0 right-8 w-1/4 h-72 translate-y-1/4">
+              <Image
+                src="/images/hello-dashboard.png"
+                alt="Welcome illustration"
+                fill
+                style={{ objectFit: 'cover', objectPosition: 'bottom right' }}
+                priority
+              />
+            </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
