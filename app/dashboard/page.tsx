@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import ApplicationCard from '../components/ApplicationCard';
 import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
 import { 
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
   LineChart, Line, PieChart, Pie, Cell
@@ -10,7 +11,6 @@ import {
 import { FaTrophy, FaFilter } from 'react-icons/fa';
 
 export default function Dashboard() {
-  // Mock user data
   const userData = {
     name: "John Doe",
     applicationsSent: 50,
@@ -18,7 +18,6 @@ export default function Dashboard() {
     leaderboardPosition: 15
   };
 
-  // Mock chart data
   const applicationData = [
     { month: 'Jan', applications: 4 },
     { month: 'Feb', applications: 7 },
@@ -37,32 +36,29 @@ export default function Dashboard() {
 
   const COLORS = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042'];
 
-  // Example applications with different progress stages
   const applications = [
     {
       id: 1,
       companyLogo: '/images/huddlehive.jpeg',
       jobTitle: 'HuddleHive Graduate Scheme 2026',
-      currentStep: 2 // Online Assessment stage
+      currentStep: 2
     },
     {
       id: 2,
       companyLogo: '/images/huddlehive.jpeg',
       jobTitle: 'HuddleHive Software Engineer',
-      currentStep: 0 // Application Started stage
+      currentStep: 0
     },
     {
       id: 3,
       companyLogo: '/images/huddlehive.jpeg',
       jobTitle: 'HuddleHive Product Manager',
-      currentStep: 4 // Accepted stage
+      currentStep: 4
     }
   ];
 
-  // Filter state
   const [filter, setFilter] = useState('all');
 
-  // Filtered applications
   const filteredApplications = applications.filter(app => {
     if (filter === 'all') return true;
     if (filter === 'submitted' && app.currentStep >= 1) return true;
@@ -83,21 +79,17 @@ export default function Dashboard() {
             <p className="poppins-medium text-xl text-gray-600">Your candid insights are ready!</p>
           </div>
 
-          {/* Stats Section */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-            {/* Applications Sent */}
             <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
               <h1 className="poppins-bold text-6xl text-blue-600 mb-2">{userData.applicationsSent}</h1>
               <p className="poppins-medium text-gray-600 text-center">applications sent</p>
             </div>
 
-            {/* Interview Score */}
             <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
               <h1 className="poppins-bold text-6xl text-blue-600 mb-2">{userData.interviewScore}%</h1>
               <p className="poppins-medium text-gray-600 text-center">interview score</p>
             </div>
 
-            {/* Leaderboard Position */}
             <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
               <div className="flex items-center">
                 <FaTrophy className="text-yellow-500 text-4xl mr-2" />
@@ -107,9 +99,7 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Analytics Section */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-            {/* Applications Over Time */}
             <div className="bg-white rounded-lg shadow-md p-6">
               <h2 className="poppins-semibold text-xl mb-4 text-gray-800">Applications Over Time</h2>
               <div className="h-64">
@@ -125,7 +115,6 @@ export default function Dashboard() {
               </div>
             </div>
 
-            {/* Interview Performance */}
             <div className="bg-white rounded-lg shadow-md p-6">
               <h2 className="poppins-semibold text-xl mb-4 text-gray-800">Interview Performance</h2>
               <div className="h-64">
@@ -152,12 +141,10 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Live Applications Section */}
           <div className="bg-white rounded-lg shadow-md p-6 mb-8">
             <div className="flex justify-between items-center mb-6">
               <h2 className="poppins-semibold text-2xl text-gray-800">Live Applications</h2>
 
-              {/* Filter Dropdown */}
               <div className="flex items-center">
                 <FaFilter className="text-gray-600 mr-2" />
                 <select 
@@ -190,6 +177,7 @@ export default function Dashboard() {
           </div>
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
