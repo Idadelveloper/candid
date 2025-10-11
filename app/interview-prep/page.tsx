@@ -7,14 +7,10 @@ import InterviewCard from '../components/InterviewCard';
 import { FaUserTie, FaCode, FaCogs, FaChartLine } from 'react-icons/fa';
 
 export default function InterviewPrep() {
-  // Mock function for handling the start button click
   const handleStartInterview = (type: string) => {
     console.log(`Starting ${type} interview`);
-    // In a real implementation, this would navigate to the interview session
-    // or open a modal to start the interview
   };
 
-  // Interview types with their descriptions
   const interviewTypes = [
     {
       id: 'behavioral',
