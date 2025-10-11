@@ -83,7 +83,6 @@ const Navbar: React.FC = () => {
           </div>
         </div>
 
-        {/* Mobile menu button and dropdown (hidden on desktop) */}
         <div className="md:hidden mt-4">
           <div className="flex flex-wrap justify-center gap-4">
             <Link 
