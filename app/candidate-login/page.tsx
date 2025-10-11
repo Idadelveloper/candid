@@ -3,7 +3,7 @@ import Image from 'next/image';
 
 function CandidateLogin() {
     return (
-        <div className="flex h-screen">
+        <div className="flex h-screen bg-white">
             <div className="w-1/2 relative">
                 <Image 
                     src="/images/login.png" 
@@ -14,22 +14,27 @@ function CandidateLogin() {
                 />
             </div>
 
-            <div className="w-1/2 flex flex-col items-center justify-center p-10">
+            <div className="w-1/2 flex flex-col items-center justify-center p-10 bg-white relative">
+                {/* Recruiter login link */}
+                <div className="absolute top-4 right-4">
+                    <a href="/recruiter-login" className="text-blue-600 text-sm poppins-regular hover:underline">
+                        Not a candidate? Login as Recruiter
+                    </a>
+                </div>
+
                 {/* Logo */}
                 <div className="mb-8">
                     <Image 
                         src="/images/logo.png" 
                         alt="Company Logo" 
-                        width={150} 
-                        height={50} 
+                        width={200} 
+                        height={67} 
                         priority
                     />
                 </div>
 
-                {/* Title */}
                 <h1 className="poppins-semibold text-3xl mb-8">Candidate Login</h1>
 
-                {/* Form */}
                 <form className="w-full max-w-md">
                     <div className="mb-4">
                         <label htmlFor="email" className="block poppins-medium mb-2">Email</label>
@@ -43,7 +48,10 @@ function CandidateLogin() {
                     </div>
 
                     <div className="mb-6">
-                        <label htmlFor="password" className="block poppins-medium mb-2">Password</label>
+                        <div className="flex justify-between items-center mb-2">
+                            <label htmlFor="password" className="poppins-medium">Password</label>
+                            <a href="/forgot-password" className="text-blue-600 text-sm poppins-regular hover:underline">Forgot password?</a>
+                        </div>
                         <input 
                             type="password" 
                             id="password" 
@@ -59,6 +67,12 @@ function CandidateLogin() {
                     >
                         Login
                     </button>
+
+                    <div className="mt-4 text-center">
+                        <p className="poppins-regular text-gray-600">
+                            Don't have an account? <a href="/signup" className="text-blue-600 hover:underline">Create account</a>
+                        </p>
+                    </div>
                 </form>
             </div>
         </div>
