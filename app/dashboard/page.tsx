@@ -143,38 +143,7 @@ export default function Dashboard() {
                                 </ResponsiveContainer>
                             </div>
                         </div>
-
-                        {/* Pie Chart */}
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h2 className="poppins-semibold text-xl mb-4 text-gray-800">Interview Performance</h2>
-                            <div className="h-64">
-                                <ResponsiveContainer width="100%" height="100%">
-                                    <PieChart>
-                                        {/* @ts-ignore */}
-                                        <Pie
-                                            data={interviewData as any}
-                                            dataKey="value"
-                                            nameKey="name"
-                                            cx="50%"
-                                            cy="50%"
-                                            outerRadius={80}
-                                            fill="#8884d8"
-                                            labelLine={false}
-                                            label={(props: any) => {
-                                                const name: string = props.name;
-                                                const percent: number = Number(props.percent ?? 0);
-                                                return `${name}: ${(percent * 100).toFixed(0)}%`;
-                                            }}
-                                        >
-                                            {interviewData.map((entry, index) => (
-                                                <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
-                                            ))}
-                                        </Pie>
-                                        <Tooltip />
-                                    </PieChart>
-                                </ResponsiveContainer>
-                            </div>
-                        </div>
+                        
                     </div>
 
                     {/* Live Applications */}
