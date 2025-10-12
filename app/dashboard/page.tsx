@@ -150,6 +150,7 @@ export default function Dashboard() {
                             <div className="h-64">
                                 <ResponsiveContainer width="100%" height="100%">
                                     <PieChart>
+                                        {/* @ts-ignore */}
                                         <Pie
                                             data={interviewData as any}
                                             dataKey="value"
