@@ -23,7 +23,7 @@ const Footer: React.FC = () => {
               </div>
             </Link>
             <p className="poppins-regular text-gray-600 mb-4">
-              Helping candidates find their dream jobs and recruiters find the perfect talent.
+              The Honest Way to Your Next Job
             </p>
             <div className="flex space-x-4">
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-600">
