@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
+import Navbar from "@/app/components/Navbar";
 
 export default function LiveInterviewPage() {
     const [conversation, setConversation] = useState<
@@ -87,68 +88,74 @@ export default function LiveInterviewPage() {
     };
 
     return (
-        <div className="max-w-3xl mx-auto p-6 space-y-4">
-            <h1 className="text-3xl font-bold">Live AI Mock Interview</h1>
-
-            {/* Fake interviewer video */}
-            <div className="rounded overflow-hidden w-full h-[480px] bg-black">
-                <video
-                    src="/fake-interviewer.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    className="w-full h-full object-cover"
-                />
-            </div>
-
-            {/* Conversation log */}
-            <div className="border p-4 rounded bg-gray-50 space-y-2 max-h-64 overflow-y-auto">
-                {conversation.map((c, i) => (
-                    <p key={i} className={c.role === "ai" ? "text-blue-600" : "text-gray-800"}>
-                        {c.role === "ai" ? "AI: " : "You: "} {c.text}
-                    </p>
-                ))}
-            </div>
-
-            {/* Controls */}
-            <div className="flex items-center gap-3">
-                {!recording ? (
-                    <button
-                        onClick={startRecording}
-                        className="bg-green-600 text-white px-4 py-2 rounded"
-                    >
-                        🎙️ Start Recording
-                    </button>
-                ) : (
-                    <button
-                        onClick={stopRecording}
-                        className="bg-red-600 text-white px-4 py-2 rounded"
-                    >
-                        ⏹️ Stop
-                    </button>
-                )}
-                {chunks.length > 0 && !recording && (
-                    <button
-                        onClick={() => sendAudio()}
-                        className="bg-blue-600 text-white px-4 py-2 rounded"
-                    >
-                        🚀 Submit Answer
-                    </button>
-                )}
-                <button
-                    onClick={() => sendAudio(true)}
-                    className="bg-gray-800 text-white px-4 py-2 rounded"
-                >
-                    🛑 End Interview
-                </button>
-            </div>
-
-            {/* AI feedback */}
-            {aiText && (
-                <div className="mt-4 p-2 border rounded bg-gray-100">
-                    <strong>AI:</strong> {aiText}
+        <div>
+            <Navbar/>
+            <div className="max-w-3xl mx-auto p-6 space-y-4">
+                
+                <h1 className="text-3xl font-bold">Live AI Mock Interview</h1>
+    
+                {/* Fake interviewer video */}
+                <div className="rounded overflow-hidden w-full h-[480px] bg-black">
+                    <video
+                        src="/fake-interviewer.mp4"
+                        autoPlay
+                        loop
+                        muted
+                        className="w-full h-full object-cover"
+                    />
                 </div>
-            )}
+    
+                {/* Conversation log */}
+                <div className="border p-4 rounded bg-gray-50 space-y-2 max-h-64 overflow-y-auto">
+                    {conversation.map((c, i) => (
+                        <p key={i} className={c.role === "ai" ? "text-blue-600" : "text-gray-800"}>
+                            {c.role === "ai" ? "AI: " : "You: "} {c.text}
+                        </p>
+                    ))}
+                </div>
+    
+                {/* Controls */}
+                <div className="flex items-center gap-3 justify-between ">
+                    <div>
+                        {!recording ? (
+                            <button
+                                onClick={startRecording}
+                                className="bg-[#105474] text-white px-4 py-2 rounded-3xl hover:bg-[#0d3b4a]"
+                            >
+                                🎙️ Start Recording
+                            </button>
+                        ) : (
+                            <button
+                                onClick={stopRecording}
+                                className="bg-red-600 text-white px-4 py-2 rounded-3xl"
+                            >
+                                ⏹️ Stop
+                            </button>
+                        )}
+                        {chunks.length > 0 && !recording && (
+                            <button
+                                onClick={() => sendAudio()}
+                                className="hover:bg-[#105474] border-[#105474] border-3 text-[#105474] hover:text-white px-4 py-2 rounded-3xl ml-2"
+                            >
+                                🚀 Submit Answer
+                            </button>
+                        )}
+                    </div>
+                    <button
+                        onClick={() => sendAudio(true)}
+                        className="bg-[#105474] text-white px-4 py-2 rounded-3xl hover:bg-[#0d3b4a]"
+                    >
+                        🛑 End Interview
+                    </button>
+                </div>
+    
+                {/* AI feedback */}
+                {aiText && (
+                    <div className="mt-4 p-2 border rounded bg-gray-100">
+                        <strong>AI:</strong> {aiText}
+                    </div>
+                )}
+            </div>
         </div>
     );
 }

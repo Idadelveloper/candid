@@ -53,7 +53,7 @@ function RecruiterLogin() {
 
                         <button 
                             type="submit" 
-                            className="w-full bg-blue-600 text-white poppins-medium py-3 rounded-md hover:bg-blue-700 transition-colors"
+                            className="w-full bg-green-600 text-white poppins-medium py-3 rounded-md hover:bg-green-700 transition-colors"
                         >
                             Login
                         </button>
