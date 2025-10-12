@@ -22,7 +22,7 @@ const ApplicationCard: React.FC<ApplicationCardProps> = ({
   ];
 
   return (
-    <div className="flex w-full bg-white rounded-lg shadow-md overflow-hidden border border-gray-200">
+    <div className="flex w-full bg-[#2426261F] rounded-3xl shadow-md overflow-hidden border border-gray-200">
       <div className="w-1/6 flex items-center justify-center p-4 bg-gray-50">
         <div className="relative w-16 h-16 rounded-full overflow-hidden">
           <Image

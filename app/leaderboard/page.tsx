@@ -8,6 +8,7 @@ import PointsCard from '../components/PointsCard';
 import TopRankerCard from '../components/TopRankerCard';
 import RankingCard from '../components/RankingCard';
 import { FaMedal, FaUsers, FaCoins, FaFilter, FaUserPlus } from 'react-icons/fa';
+import LayoutWithBackground from "@/app/components/LayoutWithBackground";
 
 export default function Leaderboard() {
   const userData = {
@@ -119,11 +120,11 @@ export default function Leaderboard() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <Navbar />
+        <LayoutWithBackground>
       <div className="p-8">
         <div className="max-w-7xl mx-auto">
 
-          <div className="bg-white rounded-lg shadow-md p-8 mb-8 flex justify-between items-center relative overflow-hidden">
+          <div className="bg-white rounded-3xl shadow-md p-8 mb-8 flex justify-between items-center relative overflow-hidden">
             <div className="flex-1 z-10">
               <h1 className="poppins-bold text-4xl text-gray-800 mb-2">Leaderboard</h1>
               <p className="poppins-medium text-xl text-gray-600 max-w-2xl">
@@ -237,6 +238,7 @@ export default function Leaderboard() {
           </div>
         </div>
       </div>
+        </LayoutWithBackground>
       <Footer />
     </div>
   );

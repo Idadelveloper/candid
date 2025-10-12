@@ -15,7 +15,7 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0">
             <Link href="/">
-              <div className="relative h-10 w-32 cursor-pointer">
+              <div className="relative h-12 w-40 cursor-pointer">
                 <Image
                   src="/images/logo.png"
                   alt="Logo"
@@ -33,18 +33,19 @@ const Navbar: React.FC = () => {
                 href="/find-jobs" 
                 className={`poppins-medium px-3 py-2 rounded-md ${
                   pathname === '/find-jobs' 
-                    ? 'text-blue-600 bg-blue-50' 
-                    : 'text-gray-700 hover:text-blue-600'
+                    ? 'text-[#1A71AE] bg-blue-50' 
+                    : 'text-[#105474] hover:text-[#1A71AE]'
                 }`}
               >
                 Find Jobs
               </Link>
               <Link 
-                href="/mock-interview" 
+                href="/interview-prep" 
                 className={`poppins-medium px-3 py-2 rounded-md ${
-                  pathname === '/mock-interview' 
-                    ? 'text-blue-600 bg-blue-50' 
-                    : 'text-gray-700 hover:text-blue-600'
+                  pathname === '/interview-prep'
+                    ? 'text-[#1A71AE] bg-blue-50' 
+                    : 'text-gray-700 hover:text-[#1A71AE]'
+
                 }`}
               >
                 Interview Prep
@@ -53,8 +54,8 @@ const Navbar: React.FC = () => {
                 href="/leaderboard" 
                 className={`poppins-medium px-3 py-2 rounded-md ${
                   pathname === '/leaderboard' 
-                    ? 'text-blue-600 bg-blue-50' 
-                    : 'text-gray-700 hover:text-blue-600'
+                    ? 'text-[#1A71AE] bg-blue-50' 
+                    : 'text-[#105474]  hover:text-[#1A71AE]'
                 }`}
               >
                 Leaderboard
@@ -68,13 +69,13 @@ const Navbar: React.FC = () => {
               href="/dashboard" 
               className={`poppins-medium px-3 py-2 rounded-md ${
                 pathname === '/dashboard' 
-                  ? 'text-blue-600 bg-blue-50' 
-                  : 'text-gray-700 hover:text-blue-600'
+                  ? 'text-[#1A71AE]  bg-blue-50' 
+                  : 'text-[#105474] hover:text-[#1A71AE] '
               }`}
             >
               Dashboard
             </Link>
-            <button className="text-gray-600 hover:text-blue-600 focus:outline-none">
+            <button className="text-gray-600 hover:text-[#1A71AE] focus:outline-none">
               <FaBell className="h-6 w-6" />
             </button>
             <button className="text-gray-600 hover:text-blue-600 focus:outline-none">
@@ -96,9 +97,9 @@ const Navbar: React.FC = () => {
               Find Jobs
             </Link>
             <Link 
-              href="/mock-interview" 
+              href="/interview-prep" 
               className={`poppins-medium px-3 py-2 rounded-md ${
-                pathname === '/mock-interview' 
+                pathname === '/interview-prep' 
                   ? 'text-blue-600 bg-blue-50' 
                   : 'text-gray-700 hover:text-blue-600'
               }`}

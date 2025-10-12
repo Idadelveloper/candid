@@ -4,7 +4,6 @@ import React from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import InterviewFeedbackCard from '../components/InterviewFeedbackCard';
-import Image from 'next/image';
 
 export default function InterviewsFeedback() {
   const feedbackData = [
@@ -66,37 +65,10 @@ export default function InterviewsFeedback() {
     <div className="min-h-screen bg-gray-50">
       <Navbar />
       <div className="p-8">
-        <div className="max-w-7xl mx-auto relative min-h-[800px]">
-          {/* Background image container */}
-          <div className="absolute inset-0 w-full h-full z-0 opacity-70">
-            <div className="relative w-full h-full">
-              {/* Left side image */}
-              <div className="absolute left-0 top-1/2 transform -translate-y-1/2 w-1/4 h-1/2 hidden md:block">
-                <Image
-                  src="/images/page-left.png"
-                  alt="Page left decoration"
-                  fill
-                  style={{ objectFit: 'contain', objectPosition: 'center left' }}
-                  priority
-                />
-              </div>
+        <div className="max-w-7xl mx-auto">
+          <h1 className="poppins-bold text-4xl text-gray-800 mb-8 text-center">Mock Interview Feedback</h1>
 
-              {/* Right side image */}
-              <div className="absolute right-0 bottom-0 w-1/4 h-1/2 hidden md:block">
-                <Image
-                  src="/images/page-right.png"
-                  alt="Page right decoration"
-                  fill
-                  style={{ objectFit: 'contain', objectPosition: 'bottom right' }}
-                  priority
-                />
-              </div>
-            </div>
-          </div>
-
-          <h1 className="poppins-bold text-4xl text-gray-800 mb-8 text-center relative z-10">Mock Interview Feedback</h1>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto mb-8 px-8 md:px-16 relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto mb-8 px-8 md:px-16">
             {feedbackData.map((feedback) => (
               <InterviewFeedbackCard
                 key={feedback.id}

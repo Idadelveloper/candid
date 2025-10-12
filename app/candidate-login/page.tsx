@@ -1,8 +1,11 @@
+"use client";
 import React from 'react';
 import Image from 'next/image';
 import Footer from '../components/Footer';
+import {useRouter} from "next/navigation";
 
 function CandidateLogin() {
+    const router = useRouter();
     return (
         <div className="flex flex-col min-h-screen bg-white">
             <div className="flex flex-grow">
@@ -44,7 +47,6 @@ function CandidateLogin() {
                                 id="email" 
                                 className="w-full p-3 border border-gray-300 rounded-md" 
                                 placeholder="Enter your email"
-                                required
                             />
                         </div>
 
@@ -58,13 +60,16 @@ function CandidateLogin() {
                                 id="password" 
                                 className="w-full p-3 border border-gray-300 rounded-md" 
                                 placeholder="Enter your password"
-                                required
                             />
                         </div>
 
                         <button 
-                            type="submit" 
+
                             className="w-full bg-blue-600 text-white poppins-medium py-3 rounded-md hover:bg-blue-700 transition-colors"
+                            onClick={(e) => {
+                                e.preventDefault(); // stop the form from reloading
+                                router.push("/dashboard");
+                            }}
                         >
                             Login
                         </button>

@@ -31,6 +31,7 @@ export default function Dashboard() {
         leaderboardPosition: 15
     };
 
+
     const applicationData = [
         { month: 'Jan', applications: 4 },
         { month: 'Feb', applications: 7 },
@@ -215,3 +216,4 @@ export default function Dashboard() {
         </div>
     );
 }
+
