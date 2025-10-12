@@ -27,7 +27,7 @@ export default function Leaderboard() {
       id: 'user1',
       position: 1,
       name: 'Alex Johnson',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/yinka.png',
       applications: 120,
       points: 9800,
       field: 'Data Science'
@@ -36,7 +36,7 @@ export default function Leaderboard() {
       id: 'user2',
       position: 2,
       name: 'Sam Taylor',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/pinkavatar.png',
       applications: 95,
       points: 8500,
       field: 'UX Design'
@@ -45,7 +45,7 @@ export default function Leaderboard() {
       id: 'user3',
       position: 3,
       name: 'Jordan Lee',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/johndoe.png',
       applications: 88,
       points: 7200,
       field: 'Product Management'
@@ -58,7 +58,7 @@ export default function Leaderboard() {
       id: 'user4',
       position: 4,
       name: 'Casey Morgan',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/charliebrown.png',
       applications: 75,
       points: 6800,
       field: 'Software Engineering'
@@ -67,7 +67,7 @@ export default function Leaderboard() {
       id: 'user5',
       position: 5,
       name: 'Riley Smith',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/melaniebrown.png',
       applications: 68,
       points: 6200,
       field: 'Data Science'
@@ -76,7 +76,7 @@ export default function Leaderboard() {
       id: 'user6',
       position: 6,
       name: 'Taylor Wilson',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/johndoe.png',
       applications: 62,
       points: 5900,
       field: 'Marketing'
@@ -85,7 +85,7 @@ export default function Leaderboard() {
       id: 'user7',
       position: 7,
       name: 'Jamie Garcia',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/hackathonparty.png',
       applications: 58,
       points: 5500,
       field: 'Finance'
@@ -94,7 +94,7 @@ export default function Leaderboard() {
       id: 'user8',
       position: 8,
       name: 'Drew Martinez',
-      avatar: '/images/huddlehive.jpeg',
+      avatar: '/images/yinka.png',
       applications: 55,
       points: 5200,
       field: 'Software Engineering'

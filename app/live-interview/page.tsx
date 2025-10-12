@@ -92,6 +92,7 @@ export default function LiveInterviewPage() {
             // Play AI audio response
             if (data.audioUrl) {
                 setAiAudioUrl(data.audioUrl);
+                setAiText(data.nextQuestion || "");
                 const audio = new Audio(data.audioUrl);
                 audio.play();
             }

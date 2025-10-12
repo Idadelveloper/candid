@@ -124,7 +124,7 @@ export default function FindJobsPage() {
                 {recommendedJobs.map((job) => (
                   <div key={job.id} className="bg-blue-50 border border-blue-200 rounded-2xl p-6 shadow-md text-gray-900 relative">
                     <div className="absolute top-4 right-4">
-                      <span className="bg-blue-600 text-white text-xs px-2 py-1 rounded-full">
+                      <span className="bg-[#1A7FAE] text-white text-xs px-2 py-1 rounded-full">
                         {job.skillMatch}% Match
                       </span>
                     </div>
@@ -147,7 +147,7 @@ export default function FindJobsPage() {
                     <div className="mt-6 flex justify-center">
                       <button 
                         onClick={() => router.push(`/job-details/${job.id}`)}
-                        className="bg-blue-600 text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition"
+                        className="bg-[#1A7FAE] text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition"
                       >
                         Apply Now
                       </button>
@@ -181,7 +181,7 @@ export default function FindJobsPage() {
                 <div className="mt-6 flex justify-center">
                   <button 
                     onClick={() => router.push(`/job-details/${job.id}`)}
-                    className="bg-blue-600 text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition"
+                    className="bg-[#1A7FAE] text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition"
                   >
                     Apply
                   </button>

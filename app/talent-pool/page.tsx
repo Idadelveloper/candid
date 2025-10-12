@@ -100,7 +100,7 @@ export default function TalentPoolPage() {
                                 </p>
 
                                 <div className="mt-6 flex justify-center">
-                                    <button className="bg-blue-600 text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition">
+                                    <button className="bg-[#1A7FAE] text-white font-semibold px-6 py-2 rounded-full hover:bg-[#105474] transition">
                                         Apply
                                     </button>
                                 </div>
@@ -124,11 +124,11 @@ export default function TalentPoolPage() {
                                     {`Join our engineering team as a Software Engineer Intern. You'll help us
                                         build and improve software that customers use daily. This hands-on role
                                         lets you contribute to an agile development team and learn best
-                                        practices from senior engineers.`}
+                                        practices from senior engineers. Join us for an amazing experience!`}
                                 </p>
 
                                 <div className="mt-6 flex justify-center">
-                                    <button className="bg-blue-600 text-white font-semibold px-6 py-2 rounded-full hover:bg-blue-700 transition">
+                                    <button className="bg-[#1A7FAE] text-white font-semibold px-6 py-2 rounded-full hover:bg-[#105474] transition">
                                         Apply
                                     </button>
                                 </div>

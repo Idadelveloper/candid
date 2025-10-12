@@ -25,7 +25,7 @@ interface Application {
 
 export default function Dashboard() {
     const userData = {
-        name: "The Hack Sisters",
+        name: "The Hacker Sisters",
         applicationsSent: 50,
         interviewScore: 60,
         leaderboardPosition: 15
@@ -91,7 +91,7 @@ export default function Dashboard() {
                     <div className="bg-white rounded-lg shadow-md p-8 mb-8 flex justify-between items-center relative overflow-hidden">
                         <div className="flex-1 z-10">
                             <h2 className="poppins-bold text-4xl text-gray-800">Welcome Back,</h2>
-                            <h1 className="poppins-semibold text-3xl text-blue-600 mb-6">{userData.name}</h1>
+                            <h1 className="poppins-semibold text-3xl text-[#1A7FAE] mb-6">{userData.name}</h1>
                             <p className="poppins-medium text-xl text-gray-600">Your candid insights are ready!</p>
                         </div>
                         <div className="absolute bottom-0 right-8 w-1/4 h-72 translate-y-1/4">
@@ -108,19 +108,19 @@ export default function Dashboard() {
                     {/* Stats Cards */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
                         <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
-                            <h1 className="poppins-bold text-6xl text-blue-600 mb-2">{userData.applicationsSent}</h1>
+                            <h1 className="poppins-bold text-6xl text-[#1A7FAE] mb-2">{userData.applicationsSent}</h1>
                             <p className="poppins-medium text-gray-600 text-center">applications sent</p>
                         </div>
 
                         <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
-                            <h1 className="poppins-bold text-6xl text-blue-600 mb-2">{userData.interviewScore}%</h1>
+                            <h1 className="poppins-bold text-6xl text-[#1A7FAE] mb-2">{userData.interviewScore}%</h1>
                             <p className="poppins-medium text-gray-600 text-center">interview score</p>
                         </div>
 
                         <div className="bg-white rounded-lg shadow-md p-6 flex flex-col items-center">
                             <div className="flex items-center">
                                 <FaTrophy className="text-yellow-500 text-4xl mr-2" />
-                                <h1 className="poppins-bold text-6xl text-blue-600">{userData.leaderboardPosition}</h1>
+                                <h1 className="poppins-bold text-6xl text-[#1A7FAE]">{userData.leaderboardPosition}</h1>
                             </div>
                             <p className="poppins-medium text-gray-600 text-center">leaderboard position</p>
                         </div>
@@ -138,34 +138,8 @@ export default function Dashboard() {
                                         <XAxis dataKey="month" />
                                         <YAxis />
                                         <Tooltip />
-                                        <Bar dataKey="applications" fill="#3B82F6" />
+                                        <Bar dataKey="applications" fill="#1A7FAE" />
                                     </BarChart>
-                                </ResponsiveContainer>
-                            </div>
-                        </div>
-
-                        {/* Pie Chart for Soft Skills */}
-                        <div className="bg-white rounded-lg shadow-md p-6">
-                            <h2 className="poppins-semibold text-xl mb-4 text-gray-800">Your Soft Skills</h2>
-                            <div className="h-64">
-                                <ResponsiveContainer width="100%" height="100%">
-                                    <PieChart>
-                                        <Pie
-                                            data={interviewData}
-                                            cx="50%"
-                                            cy="50%"
-                                            labelLine={false}
-                                            label={({ name, percent }) => `${name}: ${(percent * 100).toFixed(0)}%`}
-                                            outerRadius={80}
-                                            fill="#8884d8"
-                                            dataKey="value"
-                                        >
-                                            {interviewData.map((entry, index) => (
-                                                <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
-                                            ))}
-                                        </Pie>
-                                        <Tooltip formatter={(value) => `${value}%`} />
-                                    </PieChart>
                                 </ResponsiveContainer>
                             </div>
                         </div>
