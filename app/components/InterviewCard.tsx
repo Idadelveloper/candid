@@ -16,10 +16,12 @@ const InterviewCard: React.FC<InterviewCardProps> = ({
   icon: Icon = FaVideo
 }) => {
   return (
-    <div className="flex w-full bg-white rounded-lg shadow-md overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow">
+    <div className="flex w-full bg-white rounded-4xl shadow-md overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow">
       {/* Icon section (left side) */}
       <div className="w-16 flex items-center justify-center p-4 bg-blue-50">
-        <Icon className="text-[#27ABE8] text-3xl" />
+
+        <Icon className="text-[#1A7FAE] text-3xl" />
+
       </div>
 
       {/* Content section (middle) */}
@@ -35,7 +37,8 @@ const InterviewCard: React.FC<InterviewCardProps> = ({
       <div className="flex items-center p-6 bg-gray-50">
         <button 
           onClick={onStart}
-          className="flex items-center justify-center bg-[#27ABE8] text-white poppins-medium px-4 py-2 rounded-xl hover:bg-[#1c99d2] transition-colors"
+
+          className="flex items-center justify-center bg-[#1A7FAE] text-white poppins-medium px-4 py-2 rounded-3xl hover:bg-[#105474] transition-colors"
         >
           <FaVideo className="mr-2" />
           Start

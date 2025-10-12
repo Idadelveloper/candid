@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import ApplicationCard from '../components/ApplicationCard';
 import Navbar from '../components/Navbar';
@@ -11,7 +11,7 @@ import {
 } from 'recharts';
 import { FaTrophy, FaFilter, FaLightbulb, FaSync } from 'react-icons/fa';
 
-export default function Dashboard() {
+const Dashboard = () => {
   const userData = {
     name: "The Hack Sisters",
     applicationsSent: 50,
@@ -192,4 +192,6 @@ export default function Dashboard() {
       <Footer />
     </div>
   );
-}
+};
+
+export default Dashboard;
