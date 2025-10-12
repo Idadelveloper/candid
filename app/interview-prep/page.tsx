@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import InterviewCard from '../components/InterviewCard';
@@ -47,35 +46,8 @@ export default function InterviewPrep() {
     <div className="min-h-screen bg-gray-50">
       <Navbar />
       <div className="p-8">
-        <div className="max-w-7xl mx-auto relative min-h-[800px]">
-          {/* Background image container */}
-          <div className="absolute inset-0 w-full h-full z-0 opacity-70">
-            <div className="relative w-full h-full">
-              {/* Left side image */}
-              <div className="absolute left-0 top-1/2 transform -translate-y-1/2 w-1/4 h-1/2 hidden md:block">
-                <Image
-                  src="/images/page-left.png"
-                  alt="Page left decoration"
-                  fill
-                  style={{ objectFit: 'contain', objectPosition: 'center left' }}
-                  priority
-                />
-              </div>
-
-              {/* Right side image */}
-              <div className="absolute right-0 bottom-0 w-1/4 h-1/2 hidden md:block">
-                <Image
-                  src="/images/page-right.png"
-                  alt="Page right decoration"
-                  fill
-                  style={{ objectFit: 'contain', objectPosition: 'bottom right' }}
-                  priority
-                />
-              </div>
-            </div>
-          </div>
-
-          <div className="max-w-4xl mx-auto relative z-10">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-4xl mx-auto">
             <div className="mb-8">
               <div className="flex justify-between items-center mb-2">
                 <h1 className="poppins-bold text-3xl text-gray-800">AI-Assisted Interview Preparation</h1>
