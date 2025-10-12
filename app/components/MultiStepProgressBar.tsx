@@ -18,7 +18,7 @@ const MultiStepProgressBar: React.FC<MultiStepProgressBarProps> = ({
             <div 
               className={`w-6 h-6 rounded-full flex items-center justify-center ${
                 index <= currentStep 
-                  ? 'bg-blue-600' 
+                  ? 'bg-[#1A7FAE]' 
                   : 'bg-gray-300'
               }`}
             >
@@ -31,7 +31,7 @@ const MultiStepProgressBar: React.FC<MultiStepProgressBarProps> = ({
               <div 
                 className={`flex-1 h-1 ${
                   index < currentStep 
-                    ? 'bg-blue-600' 
+                    ? 'bg-[#1A7FAE]' 
                     : 'bg-gray-300'
                 }`}
               ></div>

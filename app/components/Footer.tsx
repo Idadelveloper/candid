@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
               The Honest Way to Your Next Job
             </p>
             <div className="flex space-x-4">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-600">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#105474]">
                 <FaFacebook className="h-5 w-5" />
               </a>
               <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-400">
@@ -48,19 +48,19 @@ const Footer: React.FC = () => {
             <h3 className="poppins-semibold text-gray-800 mb-4">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/dashboard" className="poppins-regular text-gray-600 hover:text-blue-600">Dashboard</Link>
+                <Link href="/dashboard" className="poppins-regular text-gray-600 hover:text-[#105474]">Dashboard</Link>
               </li>
               <li>
-                <Link href="/mock-interview" className="poppins-regular text-gray-600 hover:text-blue-600">Interview prep</Link>
+                <Link href="/mock-interview" className="poppins-regular text-gray-600 hover:text-[#105474]">Interview prep</Link>
               </li>
               <li>
-                <Link href="/leaderboard" className="poppins-regular text-gray-600 hover:text-blue-600">Leaderboard</Link>
+                <Link href="/leaderboard" className="poppins-regular text-gray-600 hover:text-[#105474]">Leaderboard</Link>
               </li>
               <li>
-                <Link href="/jobs" className="poppins-regular text-gray-600 hover:text-blue-600">Browse Jobs</Link>
+                <Link href="/jobs" className="poppins-regular text-gray-600 hover:text-[#105474]">Browse Jobs</Link>
               </li>
               <li>
-                <Link href="/resources" className="poppins-regular text-gray-600 hover:text-blue-600">Resources</Link>
+                <Link href="/resources" className="poppins-regular text-gray-600 hover:text-[#105474]">Resources</Link>
               </li>
             </ul>
           </div>
@@ -69,19 +69,19 @@ const Footer: React.FC = () => {
             <h3 className="poppins-semibold text-gray-800 mb-4">For Users</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/candidate-login" className="poppins-regular text-gray-600 hover:text-blue-600">Candidate Login</Link>
+                <Link href="/candidate-login" className="poppins-regular text-gray-600 hover:text-[#105474]">Candidate Login</Link>
               </li>
               <li>
-                <Link href="/recruiter-login" className="poppins-regular text-gray-600 hover:text-blue-600">Recruiter Login</Link>
+                <Link href="/recruiter-login" className="poppins-regular text-gray-600 hover:text-[#105474]">Recruiter Login</Link>
               </li>
               <li>
-                <Link href="/signup" className="poppins-regular text-gray-600 hover:text-blue-600">Create Account</Link>
+                <Link href="/signup" className="poppins-regular text-gray-600 hover:text-[#105474]">Create Account</Link>
               </li>
               <li>
-                <Link href="/pricing" className="poppins-regular text-gray-600 hover:text-blue-600">Pricing</Link>
+                <Link href="/pricing" className="poppins-regular text-gray-600 hover:text-[#105474]">Pricing</Link>
               </li>
               <li>
-                <Link href="/faq" className="poppins-regular text-gray-600 hover:text-blue-600">FAQ</Link>
+                <Link href="/faq" className="poppins-regular text-gray-600 hover:text-[#105474]">FAQ</Link>
               </li>
             </ul>
           </div>
@@ -90,18 +90,18 @@ const Footer: React.FC = () => {
             <h3 className="poppins-semibold text-gray-800 mb-4">Contact Us</h3>
             <ul className="space-y-3">
               <li className="flex items-start">
-                <FaMapMarkerAlt className="h-5 w-5 text-blue-600 mt-0.5 mr-2" />
+                <FaMapMarkerAlt className="h-5 w-5 text-[#105474] mt-0.5 mr-2" />
                 <span className="poppins-regular text-gray-600">
                   32-37 Cowper St<br />
                   London EC2A 4AW, UK
                 </span>
               </li>
               <li className="flex items-center">
-                <FaPhone className="h-5 w-5 text-blue-600 mr-2" />
+                <FaPhone className="h-5 w-5 text-[#105474] mr-2" />
                 <span className="poppins-regular text-gray-600">+44000000000</span>
               </li>
               <li className="flex items-center">
-                <FaEnvelope className="h-5 w-5 text-blue-600 mr-2" />
+                <FaEnvelope className="h-5 w-5 text-[#105474] mr-2" />
                 <span className="poppins-regular text-gray-600">support@candid.ai</span>
               </li>
             </ul>
@@ -120,7 +120,7 @@ const Footer: React.FC = () => {
               />
               <button
                 type="submit"
-                className="bg-blue-600 text-white poppins-medium px-4 py-2 rounded-r-md hover:bg-blue-700 transition-colors"
+                className="bg-[#105474] text-white poppins-medium px-4 py-2 rounded-r-md hover:bg-blue-700 transition-colors"
               >
                 Subscribe
               </button>
@@ -133,13 +133,13 @@ const Footer: React.FC = () => {
             © {currentYear} Candid. All rights reserved.
           </p>
           <div className="flex justify-center space-x-4 mt-2">
-            <Link href="/privacy" className="poppins-regular text-gray-600 hover:text-blue-600 text-sm">
+            <Link href="/privacy" className="poppins-regular text-gray-600 hover:text-[#105474] text-sm">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="poppins-regular text-gray-600 hover:text-blue-600 text-sm">
+            <Link href="/terms" className="poppins-regular text-gray-600 hover:text-[#105474] text-sm">
               Terms of Service
             </Link>
-            <Link href="/cookies" className="poppins-regular text-gray-600 hover:text-blue-600 text-sm">
+            <Link href="/cookies" className="poppins-regular text-gray-600 hover:text-[#105474] text-sm">
               Cookie Policy
             </Link>
           </div>

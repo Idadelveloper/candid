@@ -45,7 +45,7 @@ Provide JSON scores for confidence, clarity, contentRelevance (0-100 each) and a
             prompt = `You are a friendly mock interviewer. The conversation so far is: ${JSON.stringify(
                 conversation
             )}.
-Generate a natural next behavioural interview question or constructive feedback in conversational tone.`;
+Generate a natural next question, as in a real interview, or constructive feedback in conversational tone.`;
         }
 
         const completion = await openai.chat.completions.create({

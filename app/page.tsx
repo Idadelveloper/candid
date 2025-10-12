@@ -23,7 +23,7 @@ export default function Home() {
               {/* Left content - Text and buttons */}
               <div className="w-full md:w-3/5 mb-8 md:mb-0 md:pr-8">
                 <h1 className="poppins-bold text-5xl md:text-6xl text-gray-800 mb-6 leading-tight">
-                  A <span className="text-blue-600">candid</span> approach to job and talent hunting
+                  A <span className="text-[#27ABE8]">candid</span> approach to job and talent hunting
                 </h1>
                 <p className="poppins-medium text-xl text-gray-600 mb-8 max-w-2xl">
                     {`Empowering candidates with transparency and a human touch.
@@ -32,13 +32,13 @@ export default function Home() {
                 <div className="flex gap-4 flex-wrap">
                   <a
                     href="/candidate-login"
-                    className="bg-blue-600 text-white poppins-medium px-8 py-4 rounded-md hover:bg-blue-700 transition-colors shadow-md"
+                    className="bg-[#27ABE8] text-white poppins-medium px-8 py-4 rounded-md hover:bg-[#105474] transition-colors shadow-md"
                   >
                     Login as Candidate
                   </a>
                   <a
                     href="/recruiter-login"
-                    className="border-2 border-blue-600 text-blue-600 poppins-medium px-8 py-4 rounded-md hover:bg-blue-50 transition-colors"
+                    className="border-2 border-[#27ABE8] text-[#27ABE8] poppins-medium px-8 py-4 rounded-md hover:bg-blue-50 transition-colors"
                   >
                     Login as Recruiter
                   </a>
@@ -73,7 +73,7 @@ export default function Home() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaRobot className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">AI Feedback on Interviews</h3>
@@ -83,7 +83,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaChartLine className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Scoring Categories</h3>
@@ -93,7 +93,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaClipboardCheck className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Progress & Leaderboard</h3>
@@ -103,7 +103,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaUserTie className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">AI Recruiter Buddy</h3>
@@ -113,7 +113,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaBriefcase className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Recommended Roles</h3>
@@ -123,7 +123,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaLaptopCode className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Mock Interviews</h3>
@@ -133,7 +133,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaUsers className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Apply with Friends</h3>
@@ -143,7 +143,7 @@ export default function Home() {
               </div>
 
               <div className="bg-white p-6 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="text-blue-600 mb-4">
+                <div className="text-[#27ABE8] mb-4">
                   <FaChartLine className="h-12 w-12" />
                 </div>
                 <h3 className="poppins-semibold text-xl mb-3 text-gray-800">Real-time Status</h3>
@@ -168,7 +168,7 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="bg-white p-8 rounded-lg shadow-md text-center">
                 <div className="bg-blue-100 rounded-full p-4 inline-flex mb-6">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-[#27ABE8]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
@@ -180,7 +180,7 @@ export default function Home() {
 
               <div className="bg-white p-8 rounded-lg shadow-md text-center">
                 <div className="bg-blue-100 rounded-full p-4 inline-flex mb-6">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-[#27ABE8]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
                   </svg>
@@ -193,7 +193,7 @@ export default function Home() {
 
               <div className="bg-white p-8 rounded-lg shadow-md text-center">
                 <div className="bg-blue-100 rounded-full p-4 inline-flex mb-6">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-12 w-12 text-[#27ABE8]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                   </svg>
                 </div>
