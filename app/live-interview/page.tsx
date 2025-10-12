@@ -27,6 +27,7 @@ export default function LiveInterviewPage() {
     const [chunks, setChunks] = useState<BlobPart[]>([]);
     const [aiAudioUrl, setAiAudioUrl] = useState<string | null>(null);
     const [aiText, setAiText] = useState<string>("");
+    const [loadingAiAudio, setLoadingAiAudio] = useState(false);
 
     // Start audio recording
     const startRecording = async (): Promise<void> => {
@@ -57,6 +58,7 @@ export default function LiveInterviewPage() {
             alert("No recording found.");
             return;
         }
+        setLoadingAiAudio(true);
 
         const formData = new FormData();
         if (!endInterview) {
@@ -83,6 +85,7 @@ export default function LiveInterviewPage() {
                 setAiText("");
                 setAiAudioUrl(null);
                 setChunks([]);
+                setLoadingAiAudio(false);
                 return;
             }
 
@@ -103,6 +106,7 @@ export default function LiveInterviewPage() {
                 setConversation((prev) => [...prev, { role: "ai", text: data.nextQuestion ?? "" }]);
                 setAiText(data.nextQuestion ?? "");
             }
+            setLoadingAiAudio(false);
         } catch (err) {
             console.error("Send audio failed:", err);
             alert("Failed to send audio. Check console.");
@@ -160,9 +164,39 @@ export default function LiveInterviewPage() {
                         {chunks.length > 0 && !recording && (
                             <button
                                 onClick={() => sendAudio()}
-                                className="hover:bg-[#105474] border-[#105474] border-2 text-[#105474] hover:text-white px-4 py-2 rounded-3xl ml-2"
+                                disabled={loadingAiAudio}
+                                className={`border-2 border-[#105474] text-[#105474] px-4 py-2 rounded-3xl ml-2 transition
+    ${loadingAiAudio
+                                    ? "opacity-50 cursor-not-allowed bg-gray-200 text-gray-500 border-gray-300"
+                                    : "hover:bg-[#105474] hover:text-white hover:border-[#105474]"}`}
                             >
-                                🚀 Submit Answer
+                                {loadingAiAudio ? (
+                                    <div className="flex items-center gap-2">
+                                        <svg
+                                            className="animate-spin h-5 w-5 text-[#105474]"
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            fill="none"
+                                            viewBox="0 0 24 24"
+                                        >
+                                            <circle
+                                                className="opacity-25"
+                                                cx="12"
+                                                cy="12"
+                                                r="10"
+                                                stroke="currentColor"
+                                                strokeWidth="4"
+                                            ></circle>
+                                            <path
+                                                className="opacity-75"
+                                                fill="currentColor"
+                                                d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+                                            ></path>
+                                        </svg>
+                                        <span>Loading...</span>
+                                    </div>
+                                ) : (
+                                    "🚀 Submit Answer"
+                                )}
                             </button>
                         )}
                     </div>
