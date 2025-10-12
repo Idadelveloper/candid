@@ -26,8 +26,8 @@ export default function Home() {
                   A <span className="text-blue-600">candid</span> approach to job and talent hunting
                 </h1>
                 <p className="poppins-medium text-xl text-gray-600 mb-8 max-w-2xl">
-                  Empowering candidates with transparency and a human touch. 
-                  We're revolutionizing the job search process with AI-powered insights and real-time feedback.
+                    {`Empowering candidates with transparency and a human touch.
+                        We're revolutionizing the job search process with AI-powered insights and real-time feedback.`}
                 </p>
                 <div className="flex gap-4 flex-wrap">
                   <a
@@ -161,7 +161,7 @@ export default function Home() {
             <div className="text-center mb-16">
               <h2 className="poppins-bold text-4xl text-gray-800 mb-4">Our Values</h2>
               <p className="poppins-medium text-xl text-gray-600 max-w-3xl mx-auto">
-                We're committed to making the job search process more human, transparent, and empowering.
+                  {`We're committed to making the job search process more human, transparent, and empowering.`}
               </p>
             </div>
 

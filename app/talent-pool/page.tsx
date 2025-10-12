@@ -92,11 +92,11 @@ export default function TalentPoolPage() {
                                 </div>
 
                                 <p className="text-sm text-gray-700 leading-relaxed text-left">
-                                    We're looking for a sharp, detail-oriented Data Analyst Intern to join
-                                    our team. You'll work on real projects, helping to turn raw data into
-                                    valuable business insights. This is a chance to apply your academic
-                                    skills and learn from experienced data professionals in a fast-paced
-                                    environment.
+                                    {`We're looking for a sharp, detail-oriented Data Analyst Intern to join
+                                        our team. You'll work on real projects, helping to turn raw data into
+                                        valuable business insights. This is a chance to apply your academic
+                                        skills and learn from experienced data professionals in a fast-paced
+                                        environment.`}
                                 </p>
 
                                 <div className="mt-6 flex justify-center">
@@ -121,10 +121,10 @@ export default function TalentPoolPage() {
                                 </div>
 
                                 <p className="text-sm text-gray-700 leading-relaxed text-left">
-                                    Join our engineering team as a Software Engineer Intern. You'll help us
-                                    build and improve software that customers use daily. This hands-on role
-                                    lets you contribute to an agile development team and learn best
-                                    practices from senior engineers.
+                                    {`Join our engineering team as a Software Engineer Intern. You'll help us
+                                        build and improve software that customers use daily. This hands-on role
+                                        lets you contribute to an agile development team and learn best
+                                        practices from senior engineers.`}
                                 </p>
 
                                 <div className="mt-6 flex justify-center">
