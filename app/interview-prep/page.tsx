@@ -5,8 +5,11 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import InterviewCard from '../components/InterviewCard';
 import { FaUserTie, FaCode, FaCogs, FaChartLine } from 'react-icons/fa';
+import LayoutWithBackground from "@/app/components/LayoutWithBackground";
+import {useRouter} from "next/navigation";
 
 export default function InterviewPrep() {
+    const router = useRouter();
   const handleStartInterview = (type: string) => {
     console.log(`Starting ${type} interview`);
   };
@@ -16,7 +19,7 @@ export default function InterviewPrep() {
       id: 'behavioral',
       title: 'Behavioral Interview',
       description: 'Assess how you have handled various work situations to predict your future job performance. Practice answering questions about your past experiences, teamwork, leadership, and problem-solving skills.',
-      onStart: () => handleStartInterview('behavioral'),
+      onStart: () => router.push('/live-interview'),
       icon: FaUserTie
     },
     {
@@ -43,8 +46,9 @@ export default function InterviewPrep() {
   ];
 
   return (
+      
     <div className="min-h-screen bg-gray-50">
-      <Navbar />
+        <LayoutWithBackground>
       <div className="p-8">
         <div className="max-w-4xl mx-auto">
           <div className="mb-8">
@@ -67,7 +71,9 @@ export default function InterviewPrep() {
           </div>
         </div>
       </div>
+        </LayoutWithBackground>
       <Footer />
     </div>
+      
   );
 }
