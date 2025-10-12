@@ -3,6 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import InterviewFeedback from "../components/InterviewFeedback";
 
+interface Feedback{
+    confidence: number,
+    clarity: number,
+    contentRelevance: number,
+    summary: string;
+}
+
 export default function MockInterviewPage() {
     const questions = [
         "Tell me about a time you solved a difficult problem at work.",
@@ -17,7 +24,7 @@ export default function MockInterviewPage() {
     const [recording, setRecording] = useState(false);
     const recorderRef = useRef<MediaRecorder | null>(null);
     const [chunks, setChunks] = useState<BlobPart[]>([]);
-    const [feedback, setFeedback] = useState<any>(null);
+    const [feedback, setFeedback] = useState<Feedback | null>(null);
 
     // Start camera for preview only (no video upload)
     const startCameraPreview = async () => {

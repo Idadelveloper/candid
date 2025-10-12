@@ -80,9 +80,11 @@ Only respond with the JSON object. Do not add any other explanations.`,
         }
 
         return NextResponse.json(feedback);
-    } catch (e: any) {
+    } catch (e: unknown) {
         console.error("❌ Error in handler:", e);
-        return NextResponse.json({ error: e.message }, { status: 500 });
+        if (e instanceof Error){
+            return NextResponse.json({ error: e.message }, { status: 500 });
+        }
     } finally {
         await fs.unlink(tmpPath).catch(() => {});
     }

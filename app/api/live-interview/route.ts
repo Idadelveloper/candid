@@ -80,8 +80,10 @@ Generate a natural next behavioural interview question or constructive feedback 
         const base64Audio = `data:audio/mp3;base64,${audioBuffer.toString("base64")}`;
 
         return NextResponse.json({ nextQuestion: aiText, audioUrl: base64Audio, userTranscript: transcript });
-    } catch (err: any) {
+    } catch (err: unknown) {
         console.error("Interview error:", err);
-        return NextResponse.json({ error: err.message }, { status: 500 });
+        if (err instanceof Error){
+            return NextResponse.json({ error: err.message }, { status: 500 });
+        }
     }
 }

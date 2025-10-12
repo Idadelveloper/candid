@@ -84,7 +84,7 @@ export default function InterviewsFeedback() {
           {feedbackData.length === 0 && (
             <div className="bg-white rounded-lg shadow-md p-8 text-center">
               <p className="poppins-medium text-gray-600 mb-4">
-                You haven't completed any mock interviews yet.
+                  {`You haven't completed any mock interviews yet.`}
               </p>
               <a
                 href="/interview-prep"
