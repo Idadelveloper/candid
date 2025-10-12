@@ -15,7 +15,7 @@ const Navbar: React.FC = () => {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0">
             <Link href="/">
-              <div className="relative h-10 w-32 cursor-pointer">
+              <div className="relative h-12 w-40 cursor-pointer">
                 <Image
                   src="/images/logo.png"
                   alt="Logo"
@@ -40,9 +40,9 @@ const Navbar: React.FC = () => {
                 Find Jobs
               </Link>
               <Link 
-                href="/mock-interview" 
+                href="/interview-prep" 
                 className={`poppins-medium px-3 py-2 rounded-md ${
-                  pathname === '/mock-interview' 
+                  pathname === '/interview-prep' 
                     ? 'text-blue-600 bg-blue-50' 
                     : 'text-gray-700 hover:text-blue-600'
                 }`}
@@ -96,9 +96,9 @@ const Navbar: React.FC = () => {
               Find Jobs
             </Link>
             <Link 
-              href="/mock-interview" 
+              href="/interview-prep" 
               className={`poppins-medium px-3 py-2 rounded-md ${
-                pathname === '/mock-interview' 
+                pathname === '/interview-prep' 
                   ? 'text-blue-600 bg-blue-50' 
                   : 'text-gray-700 hover:text-blue-600'
               }`}
