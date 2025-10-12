@@ -52,7 +52,8 @@ function RecruiterLogin() {
                         </div>
 
                         <button 
-                            type="submit" 
+                            type="button" 
+                            onClick={() => window.location.href = '/dashboard'}
                             className="w-full bg-blue-600 text-white poppins-medium py-3 rounded-md hover:bg-blue-700 transition-colors"
                         >
                             Login
